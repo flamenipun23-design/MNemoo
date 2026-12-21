@@ -1,0 +1,78 @@
+{
+  "name": "mnemo",
+  "version": "0.2.0",
+  "description": "Mnemo \u2014 a private, offline-first notes workspace with one-tap PDF export. Everything stays on your device.",
+  "private": true,
+  "license": "MIT",
+  "author": {
+    "name": "Mashrur Nipun",
+    "email": "masrurnipun23@gmail.com",
+    "url": "https://www.facebook.com/profile.php?id=61593672311930"
+  },
+  "keywords": [
+    "notes",
+    "notion-alternative",
+    "offline-first",
+    "pwa",
+    "blocknote",
+    "nextjs",
+    "pdf-export",
+    "indexeddb"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "build:android": "npm run build && npx cap sync android",
+    "android:debug": "npm run build && npx cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@blocknote/code-block": "^0.58.0",
+    "@blocknote/core": "^0.58.0",
+    "@blocknote/mantine": "^0.58.0",
+    "@blocknote/math-block": "^0.58.0",
+    "@blocknote/react": "^0.58.0",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@iconify-json/fluent-emoji": "^1.2.7",
+    "@mantine/core": "^9.9.1",
+    "@mantine/hooks": "^9.9.1",
+    "@sparticuz/chromium": "^158.0.1",
+    "@types/papaparse": "^5.5.3",
+    "dotenv": "17.3.1",
+    "drizzle-orm": "0.45.2",
+    "fflate": "^0.8.4",
+    "html2canvas-pro": "^2.6.8",
+    "idb-keyval": "^6.3.0",
+    "jspdf": "^4.2.1",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.94.0",
+    "next": "16.4.6",
+    "papaparse": "^5.7.2",
+    "pg": "8.20.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "@capacitor/core": "^7.4.4",
+    "@capacitor/android": "^7.4.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "drizzle-kit": "0.31.10",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "@capacitor/cli": "^7.4.4"
+  }
+}
